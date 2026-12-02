@@ -1,4 +1,3 @@
-
 [tool.release]
 version = "0.0.0"
 
@@ -7,8 +6,11 @@ tag_format = "{version}"
 version_toml = ["pyproject.toml:tool.release.version"]
 commit_message = "chore(release): {version}"
 build_command = ""
-major_on_zero = false
+major_on_zero = true
 allow_zero_version = true
+
+[tool.semantic_release.changelog.default_templates]
+mask_initial_release = false
 
 [tool.semantic_release.branches.main]
 match = "main"

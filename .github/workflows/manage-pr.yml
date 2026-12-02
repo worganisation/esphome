@@ -21,7 +21,7 @@ jobs:
   metadata:
     name: Standard PR Checks
     # yamllint disable-line rule:line-length
-    uses: worganisation/github-config-files/.github/workflows/__standard-pr-checks.yml@539b889c12470285760b747e8bb4a4c221213b59 # shared CI
+    uses: worganisation/github-config-files/.github/workflows/__standard-pr-checks.yml@0.14.6
     permissions:
       contents: read
       pull-requests: write
