@@ -1,5 +1,5 @@
 [tool.release]
-version = "0.0.0"
+version = "0.4.0"
 
 [tool.semantic_release]
 tag_format = "{version}"
