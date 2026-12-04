@@ -15,7 +15,7 @@ path:
 apt update
 apt install -y git just
 mkdir -p /srv/esphome
-git clone git@github.com:worgarside/esphome.git /srv/esphome/config
+git clone git@github.com:worganisation/esphome.git /srv/esphome/config
 cd /srv/esphome/config
 ```
 
@@ -84,6 +84,6 @@ Pull requests run the shared GCF metadata checks and Prek hooks, including ESPHo
 
 To publish a version, run **Semantic Release** from **Actions** on `main`. Choose `auto` to derive the version from semantic commits, or select a version component explicitly. Release creation is only available through manual dispatch; merging or pushing a commit does not publish a release.
 
-A published stable release starts **Propose Home Assistant submodule update**. It opens a PR updating `worganisation/home-assistant` to the released ESPHome revision. That PR requires a deliberate merge. This workflow does not flash firmware or update the Device Builder LXC.
+The [infrastructure repository](https://github.com/worganisation/infrastructure/blob/main/docs/esphome-device-builder.md) owns the standalone Device Builder LXC and deploys a pinned ESPHome source revision through Ansible. Install device firmware from Device Builder over USB or OTA.
 
 **Prek Auto-Update** maintains hook versions through pull requests that require a deliberate merge.
