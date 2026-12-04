@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v0.4.1 (2026-12-04)
+
+### Chores
+
+- **ci**: Stop proposing Home Assistant submodule updates
+  ([#29](https://github.com/worganisation/esphome/pull/29),
+  [`9be4bdc`](https://github.com/worganisation/esphome/commit/9be4bdcd22bd38002ccf4e2348da95bd9228310c))
+
+
 ## v0.4.0 (2026-12-03)
 
 ### Features
